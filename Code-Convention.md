@@ -44,8 +44,7 @@ interface Props { ... } ❌ <br />
 
 # [ CSS ]
 
-- css : sticky vs tailwind
-[discussion](https://github.com/Ajou-Play/client/discussions/6)
+- css : styled-component
 
 # [ 전역 상태 관리 ]
 
